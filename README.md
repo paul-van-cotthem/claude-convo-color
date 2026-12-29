@@ -1,6 +1,6 @@
 # Convo Color: plug-in for the Claude desktop app (Code tab) to set the background color per local conversation session or per folder. Also, a colored indicator bar above the prompt box shows which LLM-model is in use.
 
-A small add-on (a mod) for Claude, the AI assistant from Anthropic. It works in the Claude desktop app, in its Code tab. It sets the colour behind your conversation, and it can show which model you are using in a coloured row above the prompt box. It works in the app's light mode, dark mode or system mode. It does nothing in a terminal window or in a web browser. Installing it takes about two minutes. It was built and tried on a Mac.
+A small add-on (a mod) for Claude, the AI assistant from Anthropic. It works in the Claude desktop app, in its Code tab. It sets the colour behind your conversation, and it can show which model you are using in a coloured row above the prompt box. It works in the app's light mode, dark mode or system mode. It does nothing in a terminal window. In a web browser it works only in a Cloud session on claude.ai, and only when you add it there: see [Cloud sessions](#cloud-sessions). Installing it takes about two minutes. It was built and tried on a Mac.
 
 convo-color is an independent project. It is not made, endorsed or supported by Anthropic.
 
@@ -38,9 +38,9 @@ Two other things change with the conversation colour:
 > [!IMPORTANT]
 > **Requirements: check all of this before you paste the install line.** If one point is not true, the install or the add-on fails.
 >
-> 1. You use the Claude desktop app, in its Code tab. It does nothing in the Terminal app or in a web browser. The Claude Code inside the app is version 2.1.323 or later: in a Local session in the Code tab, type `/status` and read the row **Claude Code**. If it shows an older version, update the desktop app. It was tried on desktop app 5.11492.5 on a Mac.
+> 1. You use the Claude desktop app, in its Code tab. It does nothing in the Terminal app, and a web browser is a different route: see [Cloud sessions](#cloud-sessions). The Claude Code inside the app is version 2.1.323 or later: in a Local session in the Code tab, type `/status` and read the row **Claude Code**. If it shows an older version, update the desktop app. It was tried on desktop app 5.11492.5 on a Mac.
 > 2. The Claude Code in your Terminal is version 2.1.292 or later. It is a second copy, separate from the one inside the app. Type `claude --version` to check and `claude update` to update it. If Terminal says `command not found`, Claude Code is not set up on your computer.
-> 3. You will use it in a Local session. Under the prompt box, click the first button on the left and choose an entry under the heading Local. A Cloud or SSH session runs on another machine and does not load it.
+> 3. You will use it in a Local session. Under the prompt box, click the first button on the left and choose an entry under the heading Local. An add-on installed on your computer does not reach a Cloud or SSH session, because that runs on another machine. For a Cloud session, see [Cloud sessions](#cloud-sessions).
 > 4. Right after the install, `/convo-color` does not work yet. Open the Claude desktop app and go to its Code tab, not a normal Claude chat. Start a new session there and make it a Local session, not a Cloud one, as in point 3. Type any short message such as `hi`, send it and wait until Claude starts to answer. From then on `/convo-color` works in that session. Every new session needs this one message first, not only the first session after the install.
 
 ## Tips
@@ -75,7 +75,7 @@ Then, in the desktop app:
 
 1. Open the Claude desktop app and click the **Code** tab.
 2. Click **+ New** in the sidebar to start a new session. On a Mac, Command and N does the same.
-3. Under the prompt box, click the first button on the left, the one with a small computer icon and a name. A menu opens. Under the heading **Local**, choose **This computer** or any folder name. Do not choose anything under Cloud or Remote Control. If a folder button appears next to it, click it, choose **Open folder…** and pick any folder. Do this before you send your first message.
+3. Under the prompt box, click the first button on the left, the one with a small computer icon and a name. A menu opens. Under the heading **Local**, choose **This computer** or any folder name. For this route, do not choose anything under Cloud or Remote Control. A Cloud session has its own route: see [Cloud sessions](#cloud-sessions). If a folder button appears next to it, click it, choose **Open folder…** and pick any folder. Do this before you send your first message.
 4. Send any short message, such as `hi`, and let the answer start. The command exists only after the first message.
 5. Type `/convo-color` for a picker, or `/convo-color f5eedc`, `/convo-color light pink` or `/convo-color off`. Type `/convo-color row off` to turn the model row off.
 
@@ -84,7 +84,7 @@ What to expect:
 - Any colour is accepted. A folder can have a colour that all its sessions follow, and a session can have a colour of its own. Where a folder has no colour, a new session starts with the settings you set most recently in such a folder. See *Each folder and each session has its own colour*, further down.
 - A thin row above the prompt box names the model family in use, such as Opus, on a colour of its own. It follows the model when you change it. It is on from the start. See *The model row*, further down.
 - To keep the text readable, the whole app window is drawn light for a colour brighter than the grey `#737373` (relative luminance 0.17) and dark for a deeper one, whatever the app's own setting is.
-- It works only in the desktop app's Code tab, not in a terminal or a browser.
+- It works in a Local session in the desktop app's Code tab, and in a Cloud session on claude.ai once you add it there (see [Cloud sessions](#cloud-sessions)). It does nothing in a terminal.
 - When a session starts, it looks on GitHub for a newer version. If there is one, a row above the prompt box offers to update. See *Updates*, further down.
 - If the install line says `error: unknown option '--marketplace'`, `claude update` did not reach your Claude Code. See *Install it*, further down.
 
@@ -263,7 +263,7 @@ Right at the switching point neither text colour is easy to read: the contrast i
 ### Before you start
 
 - Use the Claude desktop app and open the Code tab.
-- Start a Local session. Under the prompt box, click the first button on the left, the one with a small computer icon and a name. In the menu that opens, choose This computer or any folder name under the heading Local. Do this before you send your first message. A Cloud or SSH session runs on another machine, so it does not load an add-on installed on your computer.
+- Start a Local session. Under the prompt box, click the first button on the left, the one with a small computer icon and a name. In the menu that opens, choose This computer or any folder name under the heading Local. Do this before you send your first message. An add-on installed on your computer does not reach a Cloud or SSH session, because that runs on another machine. A Cloud session needs its own route: see [Cloud sessions](#cloud-sessions).
 - Update the app first. The colour needs the Claude Code inside the app to be version 2.1.323 or later. To check, type `/status` in a Local session in the Code tab and read the row **Claude Code**. The add-on was built and tried on desktop app 5.11492.5 with Claude Code 2.1.325, on a Mac. An older version may not support add-ons.
 - Update the Claude Code in your Terminal as well. It is a second copy, separate from the one inside the app. The install line needs Claude Code 2.1.292 or later. Type `claude --version` to check and `claude update` to update it.
 - It sets the session's one colour theme, so it replaces the look of any other theme add-on you have.
@@ -345,6 +345,20 @@ If you are already inside a Claude Code terminal session, you can type this at i
 ```
 /plugin install convo-color --marketplace paul-van-cotthem/claude-convo-color
 ```
+
+### Cloud sessions
+
+> [!NOTE]
+> This was tried once, by the author, on the claude.ai web page. It was not tried over SSH, in Remote Control, in a project thread, or in a Cloud session inside the desktop app's Code tab.
+
+The install described above puts the add-on on your computer, and that does not reach a Cloud session. Anthropic's documentation says that plugins installed on your computer at user or local scope are not available in Cloud sessions. A Cloud session needs the add-on added from your account on claude.ai:
+
+1. In a web browser, open https://claude.ai/plugins and sign in.
+2. Press **Add** and add the marketplace `paul-van-cotthem/claude-convo-color`.
+3. Switch the plugin convo-color on.
+4. Start a new Cloud session. When it was tried, a blue row with the name Sonnet showed above the prompt box.
+
+A Cloud session runs on another machine. The sections *Updates* and *What it reads, sends and runs* were written for a Local session, so they may not describe what happens there. Where the add-on keeps its settings in a Cloud session was not checked. Whether a Cloud session needs a first message before `/convo-color` works was not checked either.
 
 ## On Windows
 
