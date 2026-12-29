@@ -8,7 +8,7 @@ convo-color is an independent project. It is not made, endorsed or supported by 
 
 *The picker that `/convo-color` opens above the prompt box, here in a light window. The row under it is the model row, here for Fable.*
 
-**Install in short.** First check the requirements in the box further down: if one point is not true, the install or the add-on fails. Then paste these three lines into a terminal, one after the other, and follow [Fast track instructions](#fast-track-instructions) for the steps in the app. On Windows, read [On Windows](#on-windows) first.
+**Install in short.** First check the requirements in the box further down: if one point is not true, the install or the add-on fails. Then paste these three lines into a terminal, one after the other, and follow [Fast track instructions](#fast-track-instructions) for the steps in the app. On Windows, read [On Windows](#on-windows) first. These lines are for the desktop app. A Cloud session on claude.ai needs a different route: see [Cloud sessions](#cloud-sessions).
 
 ```
 claude update
