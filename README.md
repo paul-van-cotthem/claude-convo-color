@@ -1,6 +1,6 @@
 # Convo Color: plug-in for the Claude desktop app (Code tab), and for Cloud sessions on claude.ai, to set the background color per conversation session or per folder. Also, a colored indicator bar above the prompt box shows which LLM-model is in use.
 
-A small add-on (a mod) for Claude, the AI assistant from Anthropic. It works in the Claude desktop app, in its Code tab. It sets the colour behind your conversation, and it can show which model you are using in a coloured row above the prompt box. It works in the app's light mode, dark mode or system mode. It does nothing in a terminal window. In a web browser it works only in a Cloud session on claude.ai, and only when you add it there: see [Cloud sessions](#cloud-sessions). Installing it takes about two minutes. It was built and tried on a Mac.
+A small add-on (a mod) for Claude, the AI assistant from Anthropic. It works in the Claude desktop app, in its Code tab, and in a Cloud session on claude.ai that has it added: see [Cloud sessions](#cloud-sessions). It sets the colour behind your conversation, and it can show which model you are using in a coloured row above the prompt box. It works in the app's light mode, dark mode or system mode. It does nothing in a terminal window. Installing it takes about two minutes. It was built and tried on a Mac.
 
 convo-color is an independent project. It is not made, endorsed or supported by Anthropic.
 
