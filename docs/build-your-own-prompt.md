@@ -6,7 +6,7 @@ Written 14/11/2026, from what was measured on Claude desktop app 5.11492.5 with 
 
 ## Before you start
 
-1. Open a local session in the desktop app's Code tab. Over SSH or in WSL, the backdrop is not drawn. In a cloud session it works only when the plugin is added at claude.ai from the repository as a marketplace (tried once by the author, 29/12/2026).
+1. Open a Local session in the desktop app's Code tab. This prompt was written for building the mod there. Over SSH or in WSL, the backdrop is not drawn. The finished mod works in Local and in Cloud sessions, and its README has an install route for each.
 2. If you have another theme add-on, such as the theme-examples plugin, turn its theme off first. A session holds one theme, and a later one replaces an earlier one.
 3. Fill in your colour in the prompt below, then send it.
 4. When the app asks "Turn on the mods Claude writes in this session?", choose "Turn them on".
@@ -45,4 +45,4 @@ Validate and type-check the mod as the skill says before you tell me it is ready
 
 - Send any short message first. The command exists in a session only after its first message.
 - Look at the result in light and dark mode, and send Claude a screenshot if something is off. Screenshot colours are shifted slightly from the real ones, so judge the colour by eye, not by the pixels.
-- The finished version of this mod, ready to install, is at https://github.com/paul-van-cotthem/claude-convo-color.
+- The finished version of this mod, ready to install for Local and for Cloud sessions, is at https://github.com/paul-van-cotthem/claude-convo-color.
