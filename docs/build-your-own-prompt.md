@@ -6,7 +6,7 @@ Written 14/11/2026, from what was measured on Claude desktop app 5.11492.5 with 
 
 ## Before you start
 
-1. Open a local session in the desktop app's Code tab. Over SSH, in WSL or in the cloud, the backdrop is not drawn.
+1. Open a local session in the desktop app's Code tab. Over SSH or in WSL, the backdrop is not drawn. In a cloud session it works only when the plugin is added at claude.ai from the repository as a marketplace (tried once by the author, 29/12/2026).
 2. If you have another theme add-on, such as the theme-examples plugin, turn its theme off first. A session holds one theme, and a later one replaces an earlier one.
 3. Fill in your colour in the prompt below, then send it.
 4. When the app asks "Turn on the mods Claude writes in this session?", choose "Turn them on".
