@@ -14,7 +14,7 @@ convo-color is an independent project. It is not made, endorsed or supported by 
 | :-- | :-- | :-- |
 | Where you use it | The Code tab of the Claude desktop app | The Code tab of the Claude desktop app, or the Code page on claude.ai in a web browser |
 | Where it runs | On your computer | On a machine of Anthropic, not on your computer |
-| How you install it | Three lines in a terminal, once | Add the marketplace on https://claude.ai/plugins and switch the plugin on |
+| How you install it | Three lines in a terminal, once | Add the marketplace on https://claude.ai/plugins, then add the plugin |
 | After the install | `/convo-color`, the picker, the colours and the model row | The same |
 | Full steps | [Install for Local sessions](#install-for-local-sessions) | [Install for Cloud sessions](#install-for-cloud-sessions) |
 
@@ -34,8 +34,8 @@ claude plugin list
 **Install in short, Cloud session.** First check the requirements under [Install for Cloud sessions](#install-for-cloud-sessions). Then:
 
 1. In a web browser, open https://claude.ai/plugins and sign in.
-2. Press **Add** and add the marketplace `paul-van-cotthem/claude-convo-color`.
-3. Switch the plugin convo-color on.
+2. Press **Add**, then **Add marketplace**, then **Add from a repository**. Click **Select a repository**, paste `https://github.com/paul-van-cotthem/claude-convo-color` and press **Sync**.
+3. Find convo-color in the list and press the plus button (**+**) at the right of its entry.
 4. Start a new Cloud session, in the Code tab of the desktop app or on claude.ai in a web browser. Send a short message such as `hi` and wait until Claude starts to answer.
 
 ## What it can do
@@ -156,15 +156,15 @@ This route adds the add-on to your claude.ai account. It is for Cloud sessions, 
 > 1. You can sign in to claude.ai and start Cloud sessions with your account.
 > 2. You add the add-on at claude.ai, not on your computer. A plugin installed on your computer at user or local scope is not available in Cloud sessions, according to Anthropic's install page (https://code.claude.com/docs/en/discover-plugins, tab Cloud session). The Cloud route does not need that install. The Terminal steps and the version checks of the Local route do not apply to it.
 > 3. On a Team or Enterprise plan, an Owner controls which plugins you can use, according to the same page. If convo-color is not available to you, ask your Owner.
-> 4. You start a new Cloud session after you switched the plugin on, in the Code tab of the desktop app or on claude.ai in a web browser. Anthropic's page says the same: add the plugin to your account, then start a new session.
+> 4. You start a new Cloud session after you added the plugin, in the Code tab of the desktop app or on claude.ai in a web browser. Anthropic's page says the same: add the plugin to your account, then start a new session.
 
 ### Fast track for Cloud sessions
 
 For people who know claude.ai. The rest of this route is the step-by-step version.
 
 1. In a web browser, open https://claude.ai/plugins and sign in.
-2. Press **Add** and add the marketplace `paul-van-cotthem/claude-convo-color`.
-3. Switch the plugin convo-color on.
+2. Press **Add**, then **Add marketplace**, then **Add from a repository**. Click **Select a repository**, paste `https://github.com/paul-van-cotthem/claude-convo-color` and press **Sync**.
+3. Find convo-color in the list and press the plus button (**+**) at the right of its entry.
 4. Start a new Cloud session, in the Code tab of the desktop app or on claude.ai in a web browser. Send a short message such as `hi` and wait until Claude starts to answer. The model row then shows above the prompt box: for example, a blue row with the name Sonnet.
 5. Type `/convo-color` for a picker, or `/convo-color f5eedc`, `/convo-color light pink` or `/convo-color off`. Type `/convo-color row off` to turn the model row off.
 
@@ -172,15 +172,31 @@ What to expect in a Cloud session: a thin row above the prompt box names the mod
 
 ### The Cloud steps in detail
 
-- **The marketplace.** A marketplace is a list of add-ons that lives in a GitHub repository. This project's repository is its own marketplace, so you add it by its name, `paul-van-cotthem/claude-convo-color`. It lists one add-on, convo-color. Anthropic's page also names the other ways to add a plugin to your account: pick a listed plugin or upload one. This page does not describe those.
-- **The switch.** After you add the marketplace, find convo-color in the list on https://claude.ai/plugins and switch it on.
-- **A new session.** A Cloud session picks up the plugins you have switched on when it starts, so start a new one after the switch.
+1. **Open the Plugins page.** In a web browser, open https://claude.ai/plugins and sign in.
+2. **Open the window for a marketplace.** Press **Add**, then **Add marketplace** in the menu that opens.
+3. **Choose the kind of source.** The window Add marketplace shows two choices, Browse Anthropic sources and Add from a repository. Choose **Add from a repository**.
+4. **Enter the address of this repository.** Under URL, click **Select a repository**. A list opens. Paste this address in the box at its top, which says Search GitHub or paste a repository URL:
+
+   ```
+   https://github.com/paul-van-cotthem/claude-convo-color
+   ```
+
+   If the address then appears in the list, click it. The short form `paul-van-cotthem/claude-convo-color` works too, according to the help text in the window.
+5. **Press Sync.** The button is grey as long as no repository is filled in. At the top of the window, a notice tells you to add only marketplaces you trust, because Anthropic does not control their plugins and their owners can change them later. That holds for this one too: convo-color is not made by Anthropic.
+6. **Add the plugin.** Find convo-color in the list on the Plugins page and press the plus button (**+**) at the right of its entry.
+7. **Start a new Cloud session**, in the Code tab of the desktop app or on claude.ai in a web browser. Send a short message such as `hi` and wait until Claude starts to answer.
+8. **Type `/convo-color`.** The picker opens above the prompt box.
+
+Good to know about these steps:
+
+- **What a marketplace is.** A marketplace is a list of add-ons that lives in a Git repository. This project's repository is its own marketplace, which is why you enter its address. It lists one add-on, convo-color. Anthropic's page also names the other ways to add a plugin to your account: pick a listed plugin or upload one. This page does not describe those.
+- **A new session.** A Cloud session picks up the plugins you have added when it starts, so start a new one after you have added convo-color.
 - **Nothing on your computer.** The Cloud route installs nothing on your computer and needs no Terminal.
 
 ### If the row does not show in a Cloud session
 
-- Open https://claude.ai/plugins and check that convo-color is switched on.
-- Start a new Cloud session. A session that was already open when you switched it on is not the one to look at.
+- Open https://claude.ai/plugins and check that convo-color is added.
+- Start a new Cloud session. A session that was already open when you added it is not the one to look at.
 - If Claude answers that `/convo-color` is not installed in this session, send a short message such as `hi`, wait for the answer, and type the command again.
 - On a Team or Enterprise plan, check with your Owner that you may use the plugin.
 
@@ -425,7 +441,7 @@ The picker, the background colour and the model row were tried on 29/12/2026 in 
 - The add-on has been tried on other computers than the one it was built on, but not on every setup. If a step does not match what you see, please report it: see the next point.
 - To report a problem or ask a question, open an issue on the project's page on GitHub: `https://github.com/paul-van-cotthem/claude-convo-color/issues`. You need a free GitHub account for that.
 - To remove the add-on from Local sessions, type `claude plugin uninstall convo-color@convo-color` in a terminal, then open a new session. Claude Code still remembers where the add-on came from. To remove that too, type `claude plugin marketplace remove convo-color`.
-- To remove it from Cloud sessions, switch the plugin off on https://claude.ai/plugins. This follows from the install steps and was not tried.
+- To remove it from Cloud sessions, open https://claude.ai/plugins and open convo-color there. If its page has a switch, turn that off. If it has none, open the menu on that page and choose **Remove**. This follows Anthropic's page about plugins (https://claude.com/docs/plugins/overview) and was not tried.
 
 ## On Windows
 
