@@ -1,6 +1,6 @@
 {
   "name": "convo-color",
-  "description": "Sets the colour behind the conversation in the Claude desktop app, Code tab, per session or per folder.",
+  "description": "Sets the colour behind the conversation, per session or per folder, in Local and Cloud sessions. Works in the Code tab of the Claude desktop app, and for Cloud sessions also in a web browser on claude.ai.",
   "owner": {
     "name": "paul-van-cotthem"
   },
